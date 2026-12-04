@@ -1,0 +1,555 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>La Bugambilia - Belleza Natural</title>
+
+<style>
+* {
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #fff1f6;
+  color: #49323e;
+  font-family: Georgia, serif;
+  line-height: 1.8;
+}
+
+header {
+  padding: 60px 20px;
+  text-align: center;
+  color: white;
+  background: linear-gradient(135deg,#831348,#d62d83,#f5a8ca);
+}
+
+header h1 {
+  font-size: clamp(43px,8vw,72px);
+  font-style: italic;
+  margin: 5px;
+  text-shadow: 3px 4px 7px #692044;
+}
+
+header p {
+  font-size: 19px;
+}
+
+nav {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #f7d5e3;
+  padding: 12px;
+  text-align: center;
+}
+
+nav a {
+  display: inline-block;
+  color: #902451;
+  font-weight: bold;
+  text-decoration: none;
+  margin: 6px 10px;
+}
+
+nav a:hover {
+  color: #ec2581;
+}
+
+main {
+  max-width: 1100px;
+  margin: auto;
+  padding: 20px;
+}
+
+section {
+  background: #fffdfb;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 20px;
+  border: 1px solid #f1cfdd;
+  box-shadow: 0 5px 18px #a33b651b;
+}
+
+h2 {
+  color: #b32768;
+  font-size: 27px;
+  border-bottom: 2px solid #f3c3d5;
+  padding-bottom: 8px;
+}
+
+h3 {
+  color: #bd4779;
+}
+
+p {
+  text-align: justify;
+}
+
+.foto-principal {
+  width: 100%;
+  max-height: 570px;
+  object-fit: cover;
+  border-radius: 18px;
+  box-shadow: 0 6px 20px #8f31504a;
+}
+
+figcaption {
+  text-align: center;
+  color: #98647c;
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+.datos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 14px;
+}
+
+.dato {
+  background: #fff0f5;
+  border-radius: 14px;
+  padding: 17px;
+  text-align: center;
+  border: 1px solid #f0cddd;
+}
+
+.dato strong {
+  display: block;
+  color: #a51e5e;
+}
+
+.partes {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+  gap: 17px;
+}
+
+.parte {
+  background: #fff0f5;
+  padding: 17px;
+  border-radius: 16px;
+}
+
+.parte h3 {
+  text-align: center;
+}
+
+.parte p {
+  font-size: 15px;
+}
+
+.parte img {
+  width: 100%;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(180px,1fr));
+  gap: 15px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 14px;
+}
+
+.aviso {
+  background: #fce4ed;
+  border-left: 5px solid #d23b7b;
+  padding: 18px;
+  border-radius: 12px;
+  margin: 18px 0;
+}
+
+.receta {
+  background: #fff0f5;
+  border-radius: 15px;
+  padding: 20px;
+}
+
+li {
+  margin-bottom: 9px;
+}
+
+footer {
+  background: #87234e;
+  color: white;
+  padding: 35px 15px;
+  text-align: center;
+}
+
+footer h2 {
+  color: white;
+  border: none;
+}
+
+@media(max-width:600px) {
+  main {padding: 10px;}
+  section {padding: 17px;}
+  nav a {font-size: 13px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <p>✿ DESCUBRIENDO LA NATURALEZA ✿</p>
+  <h1>La Bugambilia</h1>
+  <p>Una planta llena de color, belleza y tradición</p>
+</header>
+
+<nav>
+  <a href="#inicio">Inicio</a>
+  <a href="#origen">Origen</a>
+  <a href="#partes">Partes</a>
+  <a href="#secado">Secado</a>
+  <a href="#usos">Usos</a>
+  <a href="#remedio">Remedio</a>
+  <a href="#fuentes">Fuentes</a>
+</nav>
+
+<main>
+
+<section id="inicio">
+<h2>🌺 Conociendo la Bugambilia</h2>
+
+<figure>
+<img class="foto-principal"
+src="1000144429.jpg"
+alt="Fotografía real de la bugambilia fucsia">
+<figcaption>
+Fotografía real de la bugambilia de flores fucsias.
+</figcaption>
+</figure>
+
+<p>
+La bugambilia es una planta muy conocida por sus
+hermosos colores, principalmente rosa, fucsia,
+morado, rojo, blanco y anaranjado. Puede crecer
+como arbusto trepador y sus ramas pueden cubrir
+bardas, paredes y jardines.
+</p>
+
+<p>
+Además de su belleza, es una planta que forma
+parte de la medicina tradicional de México.
+Algunas de sus partes se han utilizado en
+preparaciones populares para molestias de
+la garganta y la tos.
+</p>
+
+<div class="datos">
+<div class="dato">
+<strong>Nombre común</strong>
+Bugambilia
+</div>
+<div class="dato">
+<strong>Nombre científico</strong>
+Bougainvillea spp.
+</div>
+<div class="dato">
+<strong>Familia</strong>
+Nyctaginaceae
+</div>
+<div class="dato">
+<strong>Tipo de planta</strong>
+Arbusto trepador
+</div>
+</div>
+</section>
+
+<section id="origen">
+<h2>🌎 Origen y distribución</h2>
+
+<p>
+La bugambilia es originaria de Sudamérica,
+especialmente de regiones de Brasil. Fue
+introducida posteriormente en diferentes
+países por su atractivo ornamental.
+</p>
+
+<h3>¿Dónde se da la bugambilia?</h3>
+
+<p>
+Se desarrolla principalmente en lugares cálidos
+y templados donde recibe abundante luz solar.
+Puede crecer en jardines, patios, parques,
+terrenos y espacios cercanos a las viviendas.
+</p>
+
+<p>
+En México se cultiva en numerosos estados.
+En el Estado de México también podemos
+encontrarla en jardines y patios, especialmente
+en zonas con condiciones adecuadas de sol,
+temperatura y drenaje.
+</p>
+
+<div class="aviso">
+<strong>Dato interesante:</strong> Las partes rosas
+y fucsias que parecen pétalos realmente se llaman
+brácteas. Las flores verdaderas son pequeñas
+y generalmente de color blanco.
+</div>
+</section>
+
+<section id="partes">
+<h2>🍃 Partes de la planta y sus funciones</h2>
+
+<div class="partes">
+
+<div class="parte">
+<h3>1. Raíz</h3>
+<p>
+Se encuentra debajo de la tierra. Su función es
+sujetar la planta al suelo, absorber agua y minerales
+y transportarlos hacia el resto de la planta.
+</p>
+</div>
+
+<div class="parte">
+<h3>2. Tallo</h3>
+<p>
+Es leñoso, resistente y puede presentar espinas.
+Sostiene las ramas, las hojas y las flores.
+También permite transportar agua y nutrientes.
+</p>
+</div>
+
+<div class="parte">
+<h3>3. Hojas</h3>
+<p>
+Son verdes y generalmente ovaladas.
+Su función principal es realizar la fotosíntesis,
+mediante la cual la planta produce su alimento
+utilizando agua, luz solar y dióxido de carbono.
+</p>
+</div>
+
+<div class="parte">
+<h3>4. Brácteas</h3>
+<p>
+Son las estructuras de colores llamativos
+que rodean las flores verdaderas. Su función
+es ayudar a atraer a los polinizadores.
+</p>
+</div>
+
+<div class="parte">
+<h3>5. Flores</h3>
+<p>
+Son pequeñas y generalmente blanquecinas.
+En ellas ocurre la reproducción sexual de la planta.
+Suelen encontrarse agrupadas en pequeños conjuntos.
+</p>
+</div>
+
+<div class="parte">
+<h3>6. Fruto y semillas</h3>
+<p>
+Después de la fecundación puede formarse
+un pequeño fruto seco que contiene la semilla.
+Esta participa en la reproducción de la planta.
+</p>
+</div>
+
+</div>
+</section>
+
+<section>
+<h2>📸 Fotografías reales de la bugambilia</h2>
+
+<p>
+Observa los detalles de las brácteas, las hojas
+y las flores de la bugambilia utilizando
+fotografías reales de la planta.
+</p>
+
+<div class="galeria">
+<figure>
+<img src="1000144429.jpg"
+style="object-position:50% 40%;"
+alt="Brácteas fucsias reales">
+<figcaption>Brácteas fucsias</figcaption>
+</figure>
+
+<figure>
+<img src="1000144429.jpg"
+style="object-position:85% 15%;"
+alt="Hojas verdes reales">
+<figcaption>Hojas verdes</figcaption>
+</figure>
+
+<figure>
+<img src="1000144429.jpg"
+style="object-position:35% 25%;"
+alt="Flores de bugambilia">
+<figcaption>Flores y brácteas</figcaption>
+</figure>
+</div>
+</section>
+
+<section id="secado">
+<h2>🍂 ¿Qué sucede cuando la bugambilia se seca?</h2>
+
+<p>
+Cuando la bugambilia pierde humedad, sus hojas
+pueden cambiar de color, volverse amarillas
+o cafés y adquirir una textura quebradiza.
+Las brácteas también pierden su intensidad
+de color y se vuelven frágiles.
+</p>
+
+<h3>¿Para qué sirven sus partes secas?</h3>
+
+<p>
+En la tradición popular, algunas partes de la
+bugambilia se han utilizado después de secarse
+para preparar infusiones. También pueden
+conservarse como muestras botánicas o utilizarse
+en decoraciones.
+</p>
+
+<div class="aviso">
+No se deben utilizar partes con moho, mal olor,
+contaminación o residuos de pesticidas.
+El secado no garantiza que una planta sea segura
+para consumir.
+</div>
+</section>
+
+<section id="usos">
+<h2>🌿 ¿Cómo se utiliza actualmente?</h2>
+
+<ul>
+<li><strong>Ornamental:</strong> se utiliza para decorar
+jardines, parques, patios y paredes.</li>
+
+<li><strong>Medicina tradicional:</strong> se ha utilizado
+en preparaciones populares relacionadas con
+la tos y las molestias de garganta.</li>
+
+<li><strong>Ambiental:</strong> sus flores pueden atraer
+insectos polinizadores y favorecer la biodiversidad.</li>
+
+<li><strong>Decorativo:</strong> sus ramas y brácteas
+pueden utilizarse en arreglos ornamentales.</li>
+</ul>
+</section>
+
+<section id="remedio">
+<h2>☕ Un remedio casero tradicional</h2>
+
+<h3>Infusión tradicional de bugambilia</h3>
+
+<p>
+En México, la infusión de bugambilia es conocida
+como una preparación de la medicina tradicional.
+Popularmente se relaciona con el alivio de la tos
+y algunas molestias leves de garganta.
+</p>
+
+<div class="receta">
+<h3>Preparación tradicional</h3>
+
+<strong>Ingredientes tradicionales:</strong>
+<ul>
+<li>Brácteas de bugambilia correctamente identificadas.</li>
+<li>Agua potable.</li>
+</ul>
+
+<strong>Procedimiento descrito tradicionalmente:</strong>
+<ol>
+<li>Se calienta agua potable.</li>
+<li>Se retira del fuego y se agregan las brácteas limpias.</li>
+<li>Se deja reposar durante unos minutos.</li>
+<li>Se filtra y se deja enfriar.</li>
+</ol>
+</div>
+
+<div class="aviso">
+<strong>Precaución importante:</strong>
+Esta preparación pertenece a la medicina tradicional,
+pero no está comprobada como tratamiento para
+curar enfermedades. No hay una dosis segura
+establecida para todas las personas. No la consumas
+sin orientación de un profesional de salud y de
+un adulto responsable. No sustituye medicamentos
+ni atención médica.
+</div>
+</section>
+
+<section>
+<h2>💗 Importancia de la bugambilia</h2>
+
+<p>
+La bugambilia es importante porque representa
+una parte de la riqueza vegetal y cultural de México.
+Su belleza permite decorar espacios naturales,
+mientras que sus flores pueden contribuir a
+la alimentación de algunos polinizadores.
+</p>
+
+<p>
+También forma parte de los conocimientos
+tradicionales sobre las plantas medicinales.
+Por eso es importante conocer sus características,
+cuidarla y aprovecharla responsablemente.
+</p>
+</section>
+
+<section id="fuentes">
+<h2>📚 Referencias bibliográficas</h2>
+
+<ol>
+<li>
+Royal Botanic Gardens, Kew. (s. f.).
+<em>Plants of the World Online.</em>
+Información sobre el género Bougainvillea.
+<a href="https://powo.science.kew.org/" target="_blank">Consultar fuente</a>.
+</li>
+
+<li>
+CONABIO. (s. f.).
+<em>Enciclovida.</em>
+Información sobre la biodiversidad de México.
+<a href="https://enciclovida.mx/" target="_blank">Consultar fuente</a>.
+</li>
+
+<li>
+North Carolina State University Extension.
+(s. f.). <em>Bougainvillea.</em>
+<a href="https://plants.ces.ncsu.edu/" target="_blank">Consultar fuente</a>.
+</li>
+
+<li>
+University of Florida, IFAS Extension.
+(s. f.). Información sobre el cultivo de bugambilia.
+<a href="https://gardeningsolutions.ifas.ufl.edu/" target="_blank">Consultar fuente</a>.
+</li>
+</ol>
+</section>
+
+</main>
+
+<footer>
+<h2>🌺 La naturaleza es una fuente de vida 🌺</h2>
+<p>Investigación sobre la planta bugambilia</p>
+<p>Conocer, valorar y cuidar nuestras plantas
+es proteger nuestro entorno.</p>
+</footer>
+
+</body>
+  </html>
+  
